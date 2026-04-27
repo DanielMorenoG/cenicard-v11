@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "CeniCard",
+    "slug": "cenicard",
+    "version": "1.0.5",
+    "scheme": "cenicard",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sena.cenicard"
+    },
+    "android": {
+      "edgeToEdgeEnabled": true,
+      "softwareKeyboardLayoutMode": "pan",
+      "package": "com.sena.cenicard",
+      "icon": "./src/Img/Logo.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/Img/Logo.png",
+        "backgroundColor": "#007832"
+      },
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "output": "single"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "CeniCard necesita acceso a tu galería para la foto de perfil."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Permite acceder a tu galería para actualizar tu foto de perfil."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6e02aae5-d89f-40c4-97d9-fb5aeb53cca0"
+      }
+    }
+  }
+}
